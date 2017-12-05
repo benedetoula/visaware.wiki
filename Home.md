@@ -1,10 +1,8 @@
 Welcome to the visaware wiki!
 
-This is where we share our knowledge, links and any supplementary materials with each other.
+This is where we share relevant knowledge, links and any supplementary materials.
 
-For now, just using this front page with section headings for everything, but if one section on here gets too big, we may want to consider turning it into its own page and just making the heading here a link to that page.
-
-
+**NOTE:** this single page is divided into sections. If a section gets too big, we may want to create a dedicated page for it and make the heading on this page a link to that page.
 
 ## Relevant Links
 * [Camera bandwidth and quality discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=136292)
