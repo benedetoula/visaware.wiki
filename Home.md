@@ -9,3 +9,4 @@ This is where we share relevant knowledge, links and any supplementary materials
 * [Picamera documentation](https://picamera.readthedocs.io/en/release-1.13/)
 * [Video bandwidth calculations](https://www.mistralsolutions.com/video-surveillance-bandwidth-requirements-calculation-utilization/)
 * [mjpg-streamer installation](https://blog.miguelgrinberg.com/post/how-to-build-and-run-mjpg-streamer-on-the-raspberry-pi)
+* [Raspberri Pi networking lessons](https://www.raspberrypi.org/learning/networking-lessons/)
