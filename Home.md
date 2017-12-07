@@ -12,3 +12,5 @@ This is where we share relevant knowledge, links and any supplementary materials
 * [Raspberri Pi networking lessons](https://www.raspberrypi.org/learning/networking-lessons/)
 * [UV4L driver install instructions](http://www.linux-projects.org/uv4l/installation/)
 * [Raspicam](https://github.com/cedricve/raspicam)
+* [Raspidisp](https://www.linux-projects.org/2016/10/25/a-new-driver-is-born/)
+
