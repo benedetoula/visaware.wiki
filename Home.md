@@ -11,3 +11,4 @@ This is where we share relevant knowledge, links and any supplementary materials
 * [mjpg-streamer installation](https://blog.miguelgrinberg.com/post/how-to-build-and-run-mjpg-streamer-on-the-raspberry-pi)
 * [Raspberri Pi networking lessons](https://www.raspberrypi.org/learning/networking-lessons/)
 * [UV4L driver install instructions](http://www.linux-projects.org/uv4l/installation/)
+* [Raspicam](https://github.com/cedricve/raspicam)
